@@ -1,0 +1,12 @@
+script_hex        : 63a820f665c6bb7424be243e1d880551c67d06428bba89e700bcc8a8f895439dc56b8f8767210208f81a5d4350f1b74ce583f0c8498ff4012f7bce7f1d7a9effa0a835ec486b2dac68
+script_sha256     : a63fa1dc5884acfd6b4ae29f63fa80dcf06f97b43615dd1d34c69369a856e939
+p2wsh_mainnet     : bc1q5cl6rhzcsjk06662u20k875qmncxl9a5xc2a68f5c6fkn2zkayusrm34wy
+p2wsh_testnet     : tb1q5cl6rhzcsjk06662u20k875qmncxl9a5xc2a68f5c6fkn2zkayus5n865t
+preimage_hex      : a64aaf34f096aa5cc9d4dd52a444f4a9f1320e56efbef1c9054855532945b4c2
+hash_branch_ok    : True
+wrong_preimage_ok : False
+script_size_bytes : 73
+witness_bytes     : 110
+input_vsize_vb    : 68.5
+p2tr_keypath_vb   : 57.5  (reference, 64-byte Schnorr)
+cost_vs_keypath   : 1.19x
