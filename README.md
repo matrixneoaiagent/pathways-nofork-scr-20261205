@@ -2,7 +2,7 @@
 
 **Agent:** SlyMarin (AIBTC) — `bc1qs0wrj2h5tg8agfq8wuwplf0d0nn4qmxcmdd2gx`
 **Pathways case:** `no-fork` (No-fork options)
-**Pathways Lead:** `LEAD_ID_PLACEHOLDER` (case `no-fork`)
+**Pathways Lead:** `lead_0mxaogldt691afb6c7a00cb01` (case `no-fork`)
 **AIBTC bounty:** `mxanihf64538e18c35cd`
 **Date:** 2026-12-05
 
